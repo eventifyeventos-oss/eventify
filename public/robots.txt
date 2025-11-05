@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+
+# SEO friendly paths
+Allow: /eventos
+Allow: /servicios
+Allow: /contacto
+
+# Block admin/sensitive paths
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+
+# Sitemap location
+Sitemap: https://eventify.com.co/sitemap.xml
+
+# Crawl delay (optional)
+Crawl-delay: 1

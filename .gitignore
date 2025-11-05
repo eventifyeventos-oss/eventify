@@ -1,0 +1,129 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# =====================================================
+# Dependencies
+# =====================================================
+/node_modules
+/.pnp
+.pnp.js
+
+# =====================================================
+# Testing & Coverage
+# =====================================================
+/coverage
+*.lcov
+.nyc_output
+
+# =====================================================
+# Next.js
+# =====================================================
+/.next/
+/out/
+next-env.d.ts
+
+# Turbopack cache (Next.js 15+)
+.next/cache
+
+# =====================================================
+# Production
+# =====================================================
+/build
+/dist
+
+# =====================================================
+# Debug logs
+# =====================================================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+lerna-debug.log*
+
+# =====================================================
+# Environment Variables
+# =====================================================
+# Local env files (never commit secrets!)
+.env
+.env*.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# But DO track the example file
+!.env.example
+
+# =====================================================
+# Vercel Deployment
+# =====================================================
+.vercel
+.vercel.json
+
+# =====================================================
+# TypeScript
+# =====================================================
+*.tsbuildinfo
+*.tsbuildinfo.*
+
+# =====================================================
+# IDE & Editor Configs
+# =====================================================
+# VS Code (keep workspace settings but ignore user-specific)
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# JetBrains IDEs (WebStorm, IntelliJ, etc.)
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# =====================================================
+# Operating System Files
+# =====================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# =====================================================
+# Project Specific
+# =====================================================
+# Storybook build output
+storybook-static/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# =====================================================
+# Optional: Remove these if you need them
+# =====================================================
+# Keep .github for workflows and instructions
+# Keep .codacy for quality analysis configuration
+
+# Miscellaneous
+*.log
+.cache
+
+.codacy
+.github
+.vscode
+.env.local
